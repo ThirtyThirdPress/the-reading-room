@@ -80,3 +80,6 @@ footer { display: flex; flex-wrap: wrap; gap: 14px 28px; padding: 28px 0 56px; m
   .help-grid article { padding: 22px 22px; }
   .contact { padding: 26px 24px; }
 }
+
+.store-badge { display: inline-block; margin-top: 28px; }
+.store-badge img { display: block; height: 50px; width: auto; }

@@ -1,9 +1,12 @@
-# The Reading Room public pages
+# The Reading Room (old address)
 
-The GitHub Pages site for The Reading Room.
+These pages moved to https://thirtythirdpress.com/the-reading-room/.
 
-- Support: `/`
-- Privacy policy: `/privacy/`
-- Public origin: `https://thirtythirdpress.github.io/the-reading-room/`
+The files here only send visitors from the old GitHub Pages address to the new one:
 
-The pages use the public contact `support@thirtythirdpress.com`. The typeface is Crimson Pro (SIL Open Font License, `fonts/CrimsonPro-OFL.txt`).
+- `/` → https://thirtythirdpress.com/the-reading-room/
+- `/privacy/` → https://thirtythirdpress.com/the-reading-room/privacy/
+
+The site itself now lives in the `ThirtyThirdPress/website` repo.
+
+The images and fonts stay, so old links to them still work.
